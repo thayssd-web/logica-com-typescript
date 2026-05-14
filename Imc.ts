@@ -27,3 +27,4 @@ if (imc < 18.5) {
 
 
 console.log(`Olá, ${nome}! Seu IMC é de ${imc.toFixed(2)} e sua classificação é: ${classificacao}`);
+
