@@ -1,10 +1,8 @@
-const prompt = require('prompt-sync')()
+const tela = require('readline-sync');
 
-const nome: string = prompt('Qual é o seu nome? ')
-const anoNascimento: number = Number(
-  prompt('Qual o seu ano de nascimento? ')
-)
+const nome:string = tela.question('Qual é o seu nome? ');
+const anoNasc:string = tela.question('Qual o seu ano de nascimento? ');
 
-const idade = 2026 - anoNascimento
+const idade: number = 2026 - Number(anoNasc);
 
-console.log('Olá, ' + nome + ' a sua idade é ' + idade + ' anos')
+console.log(`Olá, ${nome}, a sua idade é ${idade} anos.`);
